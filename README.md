@@ -54,8 +54,9 @@ Performed thorough data preparation to ensure 100% accuracy across all Pivot Tab
 ---
 
 ## Files Included
-* `Deliveries.xlsb` – Complete Excel workbook containing cleaned datasets, Pivot Tables, and the interactive dashboard.
-* `IPL_Dashboard.png` – High-resolution screenshot of the final dashboard.
+## Files Included
+* [`Deliveries.xlsb`](Deliveries.xlsb) – Complete Excel workbook containing cleaned datasets, Pivot Tables, and the interactive dashboard.
+* [`IPL_Dashboard.png`](IPL_Dashboard.png) – High-resolution screenshot of the final dashboard.
 * ---
 
 ## Author
