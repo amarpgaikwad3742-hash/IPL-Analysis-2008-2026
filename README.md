@@ -47,9 +47,19 @@ Performed thorough data preparation to ensure 100% accuracy across all Pivot Tab
 
 ### Main IPL Dashboard (2008–2026)
 ![IPL Dashboard](IPL_Dashboard.png)
+---
+
+
 
 ---
 
 ## Files Included
 * `Deliveries.xlsb` – Complete Excel workbook containing cleaned datasets, Pivot Tables, and the interactive dashboard.
 * `IPL_Dashboard.png` – High-resolution screenshot of the final dashboard.
+* ---
+
+## Author
+**Amar Gaikwad**  
+Data Analyst | Excel • Power BI • SQL  
+[LinkedIn Profile](https://linkedin.com)
+
